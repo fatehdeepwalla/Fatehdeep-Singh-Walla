@@ -109,6 +109,7 @@ A personal portfolio showcasing my academic credentials, professional experience
 ## 📜 Professional Certifications
 - Java Programming and Software Engineering Fundamentals Specialization
   - Duke University
+  - Capstone Project | 🔗[Link](https://github.com/fatehdeepwalla/Capstone-Project-Duke-University)
   - [⬇️ Certificate](Professional_Certifications/Coursera%207KCWW3JFK1S7.pdf)
 
 - Parallel, Concurrent, and Distributed Programming in Java Specialization
