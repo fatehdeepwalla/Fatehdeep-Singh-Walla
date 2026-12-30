@@ -1,7 +1,7 @@
 # Fatehdeep-Singh-Walla
 Software Engineer | AIR 707 @ GATE Computer Science | Ex-Scientist @ ISRO | B.Tech @ IIT Delhi
 
-A personal portfolio showcasing my academic credentials, professional experience, certifications, projects, and learning journey.
+A personal portfolio featuring my resume and showcasing my academic background, professional experience, technical skills, projects, certifications, and journey so far.
 
 ---
 ## Contents
