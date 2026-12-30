@@ -42,7 +42,14 @@ A personal portfolio showcasing my academic credentials, professional experience
 ---
 
 ## 📚 Books & Learning Journey
-- A record of my self-learning journey in Computer Science and Software Engineering, documenting the books and learning resources I have used along the way.
+- I graduated with a degree in **Mechanical Engineering from IIT Delhi** in **2019**.
+- I was selected by **ISRO for the post of Scientist** through campus placement during my final year of college.
+- I was posted to the **Computational Fluid Dynamics Division (CFDD), Aero Thermal Design and Synthesis Group (ADSG)**, Vikram Sarabhai Space Centre (VSSC), Indian Space Research Organisation (ISRO), Department of Space (DoS), Thiruvananthapuram, Kerala, India.
+- Alongside my work, I developed an interest in **Theoretical Computer Science**. This interest gradually grew into a long journey of self-learning, covering the full curriculum of Computer Science and Engineering.
+- I resigned from the Department of Space in **2025**, after more than six years of service.
+- I then decided to appear for the **GATE 2026 Computer Science and Information Technology examination**, in which I secured an **All India Rank (AIR) of 707**.
+- During the second half of **2026**, I studied Software Engineering and Web Development, with **Java becoming my preferred programming language**.
+- This document records my self-learning journey in Computer Science and Software Engineering, documenting the books and learning resources I have used along the way.
 - [⬇️ CS Journey.pdf](CS_Journey.pdf)
 
 ---
