@@ -8,7 +8,7 @@ A personal portfolio featuring my resume and showcasing my academic background, 
 - [📄 Resume](#-resume)
 - [🎓 Education](#-education)
 - [💼 Work Experience](#-work-experience)
-- [📚 Books & Learning Journey](#-books--learning-journey)
+- [🧭 Journey So Far](#-journey-so-far)
 - [🛠️ Relevant Knowledge & Skills](#️-relevant-knowledge--skills)
 - [💻 Projects & Coding Profile](#-projects--coding-profile)
 - [📜 Professional Certifications](#-professional-certifications)
@@ -41,7 +41,7 @@ A personal portfolio featuring my resume and showcasing my academic background, 
 
 ---
 
-## 📚 Books & Learning Journey
+## 🧭 Journey So Far
 - I graduated with a degree in **Mechanical Engineering from IIT Delhi** in **2019**.
 - I was selected by **ISRO for the post of Scientist** through campus placement during my final year of college.
 - I was posted to the **Computational Fluid Dynamics Division (CFDD), Aero Thermal Design and Synthesis Group (ADSG)**, Vikram Sarabhai Space Centre (VSSC), Indian Space Research Organisation (ISRO), Department of Space (DoS), Thiruvananthapuram, Kerala, India.
